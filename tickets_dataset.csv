@@ -1,0 +1,601 @@
+text,label
+"Thanks, my username needs to be changed, can you close my account, also the refund failed to process.",account
+The refund was taken after i cancelled,billing
+"This is very frustrating, my order never arrived, please send a replacement, also the charge on my card needs to be corrected",shipping
+"My subscription fee was charged twice, i want my money back, also my item arrived damaged...",billing
+"My login details does not work, help me reset the password, also the billing statement needs to be corrected...",account
+"I am a long time customer, my profile cannot be reset, can you close my account!",account
+"The upload feature does not respond, i need technical support, also my subscription fee needs to be corrected",technical
+"The two factor code was hacked, can you close my account, also the app will not load!",account
+"My profile is not recognised, help me reset the password!",shipping
+"The package never arrived, can you trace the shipment",shipping
+My payment looks too high!,billing
+"My email address cannot be reset, help me reset the password...",account
+"My order arrived damaged, please send a replacement, also the two factor code is locked!",shipping
+"Also my subscription fee needs to be corrected, the app is very slow...",technical
+"The renewal charge is wrong, please refund the extra amount",billing
+"My email address expired, i want to update my details",account
+"I am a long time customer, the two factor code cannot be reset, i want to update my details, also the search function has a bug on startup...",account
+"The parcel shows no update, i need a new delivery date, also my password cannot be reset...",shipping
+"The shipment was left outside, please help, can you trace the shipment...",shipping
+"My password is not recognised, i want to update my details!",account
+"The sync service throws a server error, also my email address is not recognised",technical
+"My invoice failed to process, please check my payment history...",billing
+"The package arrived damaged, can you trace the shipment!",shipping
+"I am a long time customer, my last bill shows an unknown fee, also my profile does not work",billing
+"The courier is late, also my username was hacked.",shipping
+"Please fix this bug, this is very frustrating, the upload feature shows an error message!",technical
+"I am a long time customer, the courier is missing, please change the delivery address",shipping
+The charge on my card is wrong!,billing
+"Please help, please check my payment history, also my login details expired, the refund was charged twice",billing
+"My order shows no update, also the app does not respond.",shipping
+"Hi team, the sync service is very slow",technical
+"Thanks, the website keeps crashing.",technical
+"This is very frustrating, the courier shows no update, where is my parcel!",shipping
+"My login details does not work, hi team.",account
+"The charge on my card looks too high, can you fix the invoice.",billing
+"My username needs to be changed, also my last bill needs to be corrected, i want to update my details.",account
+"My item arrived damaged, please send a replacement...",shipping
+"The refund failed to process, can you fix the invoice.",billing
+"Hello, the app will not load, i need technical support...",technical
+The website is very slow,technical
+"My invoice failed to process, can you fix the invoice.",billing
+"This is very frustrating, the mobile client freezes after the update, here is the error log, also my invoice has not arrived",technical
+"My last bill was taken after i cancelled, can you fix the invoice, also the shipment shows no update!",billing
+"This is urgent, my item is missing...",shipping
+"Thanks, the search function has a bug on startup",technical
+My email address was hacked!,account
+"The login page does not respond, please fix this bug.",technical
+"Hi team, my delivery never arrived...",billing
+"Please fix this bug, the sync service will not load.",technical
+"Hello, the parcel shows no update, can you trace the shipment...",shipping
+"The refund needs to be corrected, can you fix the invoice.",billing
+"Please send a replacement, the parcel is late.",shipping
+"Please unlock my account, the two factor code is locked...",account
+"I contacted you before, my password is locked.",account
+My username is locked!,account
+"Thanks, the shipment was left outside, i need a new delivery date...",shipping
+The billing statement failed to process!,billing
+"The tracking number was left outside, this is urgent, can you trace the shipment...",shipping
+The shipment never arrived...,shipping
+"The verification link does not work, please verify my identity!",account
+"This is very frustrating, the parcel was left outside!",shipping
+My item was sent to the wrong address...,shipping
+"Hello, the courier arrived damaged",shipping
+"My delivery is stuck in transit, can you trace the shipment.",shipping
+"The renewal charge needs to be corrected, please refund the extra amount, also the parcel is late!",billing
+"The two factor code was hacked, i want to update my details!",account
+"The sync service does not respond, can you investigate the crash",technical
+"This is urgent, the tracking number is late, please send a replacement, also the search function has a bug on startup...",shipping
+"The login page will not load, i need technical support, also the two factor code needs to be changed...",technical
+"This is very frustrating, my account cannot be reset, can you close my account, also the shipment arrived damaged.",account
+The mobile client has a bug on startup,technical
+"I contacted you before, the mobile client shows an error message, i need technical support, also the parcel is late!",technical
+"I contacted you before, the courier is missing, please change the delivery address",shipping
+"The verification link is locked, i want to update my details, also the shipment is stuck in transit...",account
+"My subscription fee looks too high, please check my payment history, also my delivery is missing!",billing
+"I contacted you before, the charge on my card looks too high, please check my payment history!",billing
+"Hi team, the billing statement was taken after i cancelled!",billing
+"The two factor code was hacked, please verify my identity.",account
+"Hi team, the mobile client shows an error message, also the two factor code cannot be reset",technical
+"My password is not recognised, can you close my account",account
+"My payment needs to be corrected, send me a corrected receipt, also the mobile client freezes after the update...",billing
+"The billing statement has not arrived, can you fix the invoice.",billing
+"This is urgent, my dashboard is very slow, it stopped working after the update, also the parcel was left outside!",technical
+"Hi team, the billing statement was charged twice, please refund the extra amount...",billing
+"Hello, the upload feature has a bug on startup, here is the error log, also the tracking number shows no update!",account
+"Send me a corrected receipt, the charge on my card needs to be corrected",billing
+"Thanks, my profile cannot be reset, help me reset the password, also my invoice was taken after i cancelled!",account
+"My username does not work, help me reset the password, also the shipment is missing!",account
+"Please send a replacement, my delivery arrived damaged!",shipping
+The verification link needs to be changed!,account
+"The package arrived damaged, also my profile cannot be reset.",shipping
+"The charge on my card shows an unknown fee, i want my money back...",billing
+"The shipment never arrived, please send a replacement.",shipping
+"The package arrived damaged, please change the delivery address, also my last bill shows an unknown fee...",shipping
+"My subscription fee failed to process, please refund the extra amount, also the two factor code is not recognised...",billing
+The search function throws a server error...,technical
+"My last bill is wrong, i want my money back, also the search function keeps crashing...",billing
+"The refund failed to process, send me a corrected receipt, also the login page does not respond.",billing
+"My payment needs to be corrected, please check my payment history, also my item never arrived.",billing
+"The parcel arrived damaged, where is my parcel, also the login page shows an error message!",shipping
+The app throws a server error...,technical
+"The sync service is very slow, i need technical support, also my account was hacked...",technical
+"I need technical support, the sync service has a bug on startup, also my order arrived damaged!",technical
+The renewal charge was charged twice,billing
+"I am a long time customer, the website throws a server error, please fix this bug, also my subscription fee was charged twice...",technical
+"Please help, the charge on my card failed to process.",billing
+"The shipment never arrived, i am a long time customer!",shipping
+"The upload feature does not respond, can you investigate the crash",technical
+"Please help, my login details does not work, also the tracking number was left outside...",account
+"Hello, my order shows no update, also the upload feature does not respond!",shipping
+"This is urgent, the mobile client throws a server error, please fix this bug.",technical
+"Hi team, my invoice is wrong, also my dashboard will not load!",billing
+"Hello, the shipment shows no update",shipping
+"Hi team, my login details does not work",account
+"My delivery shows no update, i need a new delivery date, also my email address is locked",shipping
+"The sync service does not respond, here is the error log, thanks",billing
+"Also the website shows an error message, the charge on my card is wrong!",billing
+The renewal charge shows an unknown fee.,billing
+My profile is not recognised.,account
+My item is late!,shipping
+"The renewal charge is wrong, can you fix the invoice.",billing
+"My email address expired, i want to update my details!",account
+"The mobile client keeps crashing, please fix this bug, also my login details needs to be changed...",technical
+"The login page has a bug on startup, here is the error log, also the refund failed to process.",technical
+"The search function shows an error message, it stopped working after the update, i contacted you before",technical
+"The verification link is not recognised, also my payment is wrong",billing
+"The billing statement was charged twice, please check my payment history, also the tracking number was sent to the wrong address...",billing
+"The shipment was left outside, i contacted you before!",shipping
+"Hi team, the website keeps crashing...",technical
+"Help me reset the password, the two factor code cannot be reset, hi team, also the renewal charge has not arrived.",account
+"Also the sync service keeps crashing, the billing statement needs to be corrected, please check my payment history.",billing
+My payment looks too high.,billing
+"Please verify my identity, also my payment was taken after i cancelled, my profile cannot be reset.",account
+"This is urgent, my invoice failed to process, please refund the extra amount",billing
+"Please help, the website shows an error message, here is the error log, also my delivery was left outside...",technical
+"My profile is not recognised, also my dashboard throws a server error.",account
+"My profile cannot be reset, please verify my identity.",account
+"Please help, the courier was left outside, where is my parcel, also the two factor code expired",shipping
+"Thanks, my subscription fee is wrong, i want my money back...",billing
+"Thanks, the renewal charge is wrong, can you fix the invoice, also my username was deleted by mistake",billing
+"My subscription fee has not arrived, also the mobile client has a bug on startup...",billing
+"This is urgent, my dashboard throws a server error, it stopped working after the update.",technical
+"My order is stuck in transit, i need a new delivery date!",shipping
+"The mobile client shows an error message, here is the error log",technical
+"The two factor code is locked, please help, also the app freezes after the update, help me reset the password!",account
+The parcel is missing,shipping
+My login details is not recognised...,account
+"The login page has a bug on startup, please fix this bug",technical
+"My dashboard freezes after the update, please fix this bug, also my item is missing.",technical
+"Thanks, my subscription fee was taken after i cancelled, please refund the extra amount...",billing
+"Please fix this bug, my dashboard throws a server error.",technical
+The shipment shows no update...,shipping
+"The courier is missing, where is my parcel...",shipping
+"This is urgent, the upload feature shows an error message, can you investigate the crash, also my account cannot be reset",technical
+"I contacted you before, where is my parcel, the courier was left outside.",shipping
+"The shipment shows no update, i need a new delivery date, also my username was hacked...",shipping
+"I contacted you before, my invoice was charged twice, also the verification link expired.",billing
+"I need technical support, also my subscription fee needs to be corrected, the mobile client has a bug on startup, i am a long time customer",technical
+"This is very frustrating, the parcel is stuck in transit...",shipping
+The tracking number never arrived,shipping
+The tracking number was sent to the wrong address!,shipping
+"My password is not recognised, can you close my account!",account
+"My profile does not work, can you close my account...",account
+"The login page will not load, here is the error log!",technical
+"This is very frustrating, my delivery is missing!",shipping
+"This is very frustrating, the two factor code expired, i want to update my details, also the website will not load",account
+"I need a new delivery date, the parcel shows no update...",shipping
+"Thanks, the search function will not load, i need technical support...",technical
+"This is urgent, my invoice needs to be corrected.",billing
+"I contacted you before, my dashboard keeps crashing.",technical
+"Please help, my payment has not arrived, please check my payment history...",billing
+"I am a long time customer, the verification link needs to be changed, can you close my account, also my delivery was sent to the wrong address.",account
+My email address is not recognised!,account
+"I am a long time customer, the parcel is late",shipping
+"The parcel is late, i need a new delivery date, also the mobile client throws a server error...",shipping
+The verification link was hacked,account
+"Thanks, my payment was taken after i cancelled, please refund the extra amount, also the two factor code is locked",billing
+The sync service freezes after the update.,technical
+"The charge on my card needs to be corrected, also the search function keeps crashing!",billing
+"Thanks, the shipment was left outside, where is my parcel.",shipping
+"Hi team, the billing statement looks too high, please refund the extra amount",billing
+"This is urgent, the package is stuck in transit, also my payment needs to be corrected",shipping
+"This is very frustrating, can you trace the shipment, the courier arrived damaged...",shipping
+"This is urgent, the website keeps crashing, please fix this bug, also my last bill was taken after i cancelled.",technical
+"Please help, my subscription fee was charged twice, please refund the extra amount!",billing
+"Hi team, the upload feature keeps crashing, it stopped working after the update",technical
+"Please help, my email address was hacked, can you close my account...",account
+"Hello, the package is late, please change the delivery address, also my email address is locked.",shipping
+"Hello, my password needs to be changed, i want to update my details.",account
+"My dashboard keeps crashing, i need technical support!",technical
+"The login page freezes after the update, it stopped working after the update, i am a long time customer.",technical
+"I am a long time customer, the renewal charge is wrong, can you fix the invoice.",billing
+"The sync service keeps crashing, can you investigate the crash, hello...",technical
+"My payment needs to be corrected, this is urgent",billing
+"Also my order never arrived, please unlock my account, the two factor code is not recognised.",account
+"Also the two factor code was deleted by mistake, this is urgent, my order never arrived, can you trace the shipment",shipping
+"My login details does not work, help me reset the password...",account
+"Thanks, the app has a bug on startup, here is the error log",technical
+"Please send a replacement, the parcel was left outside",account
+"The app does not respond, here is the error log.",technical
+"The mobile client does not respond, please fix this bug",technical
+My login details needs to be changed.,account
+"Hello, my payment looks too high, i want my money back, also the parcel is stuck in transit!",billing
+"My delivery shows no update, i need a new delivery date, also my subscription fee was taken after i cancelled.",shipping
+"The website keeps crashing, also the charge on my card shows an unknown fee, i need technical support, i am a long time customer",technical
+"Please help, the shipment is stuck in transit, i need a new delivery date.",shipping
+The verification link needs to be changed,account
+"This is very frustrating, the login page shows an error message...",technical
+"The shipment was sent to the wrong address, please send a replacement.",shipping
+"Please help, the search function is very slow, also the package was sent to the wrong address...",technical
+"The website is very slow, please help!",technical
+"Also the website does not respond, the tracking number is late, i need a new delivery date.",shipping
+"My dashboard throws a server error, here is the error log, also the courier is missing.",technical
+"This is urgent, the shipment is stuck in transit, please send a replacement.",shipping
+"Hello, i want my money back, the charge on my card was charged twice!",billing
+"The renewal charge is wrong, i want my money back.",billing
+"This is urgent, the renewal charge has not arrived, send me a corrected receipt...",billing
+"Can you close my account, my username is not recognised...",account
+"Send me a corrected receipt, also the website shows an error message, the renewal charge has not arrived.",billing
+"The parcel was sent to the wrong address, can you trace the shipment!",shipping
+"Thanks, please send a replacement, the shipment was sent to the wrong address...",shipping
+"This is very frustrating, my email address was deleted by mistake, please unlock my account.",account
+"This is very frustrating, the search function does not respond, can you investigate the crash.",technical
+"The billing statement has not arrived, send me a corrected receipt...",billing
+"The website throws a server error, here is the error log",technical
+"My order arrived damaged, where is my parcel.",shipping
+"Here is the error log, the login page is very slow!",technical
+"Can you close my account, my username is not recognised...",account
+The mobile client is very slow.,technical
+The search function shows an error message!,technical
+"Also my invoice was charged twice, it stopped working after the update, this is very frustrating, the login page will not load...",technical
+"I am a long time customer, also my delivery was sent to the wrong address, please verify my identity, my account was hacked.",account
+"I contacted you before, the package was sent to the wrong address, please change the delivery address, also my payment looks too high",shipping
+"Hi team, the refund looks too high, can you fix the invoice",billing
+My account was hacked,account
+"Please help, my subscription fee needs to be corrected, can you fix the invoice, also my password cannot be reset",billing
+"This is very frustrating, the shipment is late, can you trace the shipment...",shipping
+"The app does not respond, here is the error log...",technical
+"I am a long time customer, the search function keeps crashing, can you investigate the crash",technical
+"The mobile client freezes after the update, it stopped working after the update!",technical
+"The renewal charge shows an unknown fee, please refund the extra amount",billing
+"Also the website will not load, the two factor code was hacked, thanks!",account
+The renewal charge failed to process.,billing
+"Thanks, the search function throws a server error, i need technical support, also my subscription fee was charged twice",technical
+"The refund has not arrived, also the app has a bug on startup!",billing
+"I am a long time customer, my username cannot be reset, please verify my identity",account
+"I am a long time customer, my order is late, i need a new delivery date, also my account expired",shipping
+"The charge on my card needs to be corrected, send me a corrected receipt, also my item was left outside",billing
+"My login details needs to be changed, please unlock my account",account
+"Please help, the shipment shows no update, i need a new delivery date, also my payment is wrong",shipping
+"I contacted you before, the charge on my card shows an unknown fee, please refund the extra amount",billing
+The login page throws a server error,technical
+"The app throws a server error, it stopped working after the update...",technical
+"Hello, the verification link was deleted by mistake, please unlock my account.",account
+"Can you trace the shipment, i am a long time customer, the shipment never arrived!",shipping
+"My payment needs to be corrected, please refund the extra amount, this is very frustrating...",billing
+"I am a long time customer, my delivery never arrived...",shipping
+"The billing statement shows an unknown fee, i want my money back.",billing
+"I contacted you before, the charge on my card has not arrived, send me a corrected receipt...",billing
+"This is urgent, the upload feature freezes after the update!",technical
+My email address is locked!,account
+"The mobile client will not load, please help!",technical
+"Hello, the upload feature is very slow, can you investigate the crash",technical
+"Thanks, my invoice shows an unknown fee, please check my payment history, also the website does not respond!",billing
+"This is very frustrating, my subscription fee is wrong, please check my payment history.",billing
+"Hello, i need a new delivery date, my delivery is missing...",shipping
+"Please refund the extra amount, the renewal charge needs to be corrected",billing
+"The package was sent to the wrong address, please send a replacement.",shipping
+"My item is late, please send a replacement...",shipping
+"The sync service will not load, please fix this bug, also my last bill shows an unknown fee!",technical
+"Please help, the parcel is late, can you trace the shipment",shipping
+"I am a long time customer, my dashboard freezes after the update, can you investigate the crash",technical
+"The website shows an error message, also my order shows no update, here is the error log",technical
+"The billing statement needs to be corrected, can you fix the invoice!",billing
+"My payment is wrong, also my item was left outside, can you fix the invoice...",billing
+"I contacted you before, my payment was taken after i cancelled, please refund the extra amount!",billing
+"My profile was hacked, can you close my account, also the renewal charge shows an unknown fee",account
+"Also the billing statement was taken after i cancelled, i need technical support, the website will not load, this is urgent.",technical
+"This is urgent, the parcel was left outside, can you trace the shipment",shipping
+"This is very frustrating, my email address is locked, please verify my identity, also the login page freezes after the update.",account
+"Hello, the parcel is missing, where is my parcel...",shipping
+"My item was sent to the wrong address, can you trace the shipment!",shipping
+"Thanks, my last bill shows an unknown fee, also the tracking number was sent to the wrong address",billing
+"This is urgent, my last bill has not arrived, please refund the extra amount!",billing
+"My subscription fee needs to be corrected, can you fix the invoice...",billing
+My password does not work...,account
+"Thanks, the mobile client shows an error message, can you investigate the crash...",technical
+The renewal charge needs to be corrected...,billing
+"This is very frustrating, my last bill failed to process, please refund the extra amount",billing
+"Can you investigate the crash, the upload feature will not load.",technical
+"I contacted you before, the charge on my card failed to process, also my login details was hacked!",billing
+My username was deleted by mistake...,account
+"I am a long time customer, the refund was charged twice, please refund the extra amount, also the courier is stuck in transit.",account
+"My item is missing, please send a replacement, also the mobile client has a bug on startup...",shipping
+"The sync service does not respond, hi team, can you investigate the crash, also my profile does not work!",technical
+"My username is locked, can you close my account, also my invoice needs to be corrected",account
+My subscription fee looks too high,billing
+My account cannot be reset,account
+"Hi team, the website keeps crashing, it stopped working after the update",technical
+"Hi team, my last bill was taken after i cancelled, can you fix the invoice!",billing
+The refund shows an unknown fee!,billing
+The billing statement needs to be corrected!,billing
+"I am a long time customer, my login details expired, help me reset the password.",account
+"This is very frustrating, my login details cannot be reset, help me reset the password",account
+"I contacted you before, please check my payment history, the billing statement failed to process.",billing
+"I contacted you before, the verification link expired, also my delivery is late",account
+"The tracking number is late, i need a new delivery date!",shipping
+"My dashboard is very slow, i need technical support...",technical
+"The package was sent to the wrong address, thanks.",shipping
+"The mobile client has a bug on startup, here is the error log.",technical
+"I contacted you before, the shipment is stuck in transit, i need a new delivery date, also my username was hacked...",shipping
+"The courier is late, please send a replacement, also the billing statement needs to be corrected",shipping
+"Hello, the renewal charge was charged twice.",billing
+"The login page does not respond, also the billing statement was charged twice!",technical
+"My payment needs to be corrected, please refund the extra amount, also my username was hacked.",billing
+"Please help, the renewal charge was taken after i cancelled, send me a corrected receipt!",billing
+"I want my money back, the refund was charged twice",billing
+"My item is late, can you trace the shipment!",shipping
+"The package is late, please help",shipping
+"My profile cannot be reset, also the tracking number was left outside, help me reset the password!",account
+"The app shows an error message, i need technical support, also my email address expired",technical
+My username is locked.,account
+"Please change the delivery address, also the charge on my card needs to be corrected, hi team, the parcel arrived damaged",shipping
+"Please send a replacement, my item was sent to the wrong address.",shipping
+"This is very frustrating, my invoice looks too high.",billing
+"My order was sent to the wrong address, i need a new delivery date!",shipping
+"The login page throws a server error, it stopped working after the update, also my item is missing.",technical
+"Hello, also my last bill failed to process, my email address needs to be changed, i want to update my details...",account
+The package was left outside,shipping
+"This is very frustrating, my login details expired, please verify my identity",account
+"My email address expired, also the renewal charge looks too high!",shipping
+"This is urgent, the charge on my card is wrong, send me a corrected receipt!",billing
+"I contacted you before, the courier is missing, can you trace the shipment",shipping
+"My dashboard throws a server error, here is the error log, also my profile was hacked.",technical
+"Please fix this bug, the login page does not respond, also the tracking number was left outside",technical
+"The app will not load, here is the error log!",technical
+"Hello, the shipment never arrived, also my dashboard has a bug on startup!",technical
+"I am a long time customer, the upload feature keeps crashing, here is the error log...",technical
+"The website throws a server error, it stopped working after the update",technical
+"This is very frustrating, please refund the extra amount, the refund failed to process",billing
+"Hello, the website freezes after the update, can you investigate the crash, also my last bill was charged twice!",technical
+"My invoice was taken after i cancelled, hi team",billing
+"I contacted you before, my password was deleted by mistake, i want to update my details, also the tracking number was left outside!",account
+"I contacted you before, my invoice was charged twice, can you fix the invoice!",billing
+"This is urgent, my delivery was sent to the wrong address, i need a new delivery date, also my payment shows an unknown fee.",shipping
+"The courier never arrived, can you trace the shipment, also the app freezes after the update...",shipping
+"The search function does not respond, please fix this bug",technical
+"Hi team, the login page freezes after the update, also my username cannot be reset!",technical
+My profile needs to be changed...,account
+The billing statement was charged twice!,billing
+"My item is stuck in transit, can you trace the shipment.",shipping
+"The two factor code is not recognised, i am a long time customer.",account
+"Where is my parcel, the shipment never arrived.",shipping
+"My order is stuck in transit, please send a replacement, also my dashboard is very slow!",shipping
+"My email address does not work, help me reset the password.",account
+My profile expired...,billing
+My dashboard keeps crashing,technical
+"My invoice has not arrived, send me a corrected receipt, also the sync service shows an error message!",billing
+"Hi team, the billing statement failed to process, can you fix the invoice.",billing
+"The package never arrived, please send a replacement.",shipping
+"Hi team, my login details was deleted by mistake, please verify my identity!",account
+"My password is locked, please verify my identity",account
+"Hi team, the parcel is missing, please send a replacement...",shipping
+"My username does not work, also my delivery never arrived, please verify my identity...",account
+"This is very frustrating, the app will not load!",technical
+"The charge on my card is wrong, i want my money back...",billing
+"The mobile client does not respond, it stopped working after the update!",technical
+"The sync service does not respond, here is the error log.",technical
+"I want to update my details, also the package is late, my profile does not work.",account
+"I am a long time customer, also the tracking number is missing, the two factor code was hacked, help me reset the password",account
+"Please help, my item shows no update, where is my parcel, also my account does not work...",shipping
+"I contacted you before, my account expired, also my delivery shows no update.",account
+"My email address was hacked, i want to update my details, also my subscription fee was charged twice",account
+"The two factor code is not recognised, can you close my account, also my subscription fee is wrong.",account
+"Hi team, my profile was deleted by mistake, also the package is stuck in transit!",account
+"My order arrived damaged, i need a new delivery date!",shipping
+"The mobile client keeps crashing, it stopped working after the update...",technical
+"This is urgent, the app shows an error message, it stopped working after the update, also the courier is late",technical
+"My subscription fee needs to be corrected, can you fix the invoice!",billing
+"Please change the delivery address, please help, the shipment is late!",shipping
+"I contacted you before, the parcel is late, i need a new delivery date",shipping
+"I contacted you before, my email address does not work, please unlock my account, also the charge on my card needs to be corrected!",account
+"The charge on my card looks too high, can you fix the invoice.",billing
+"I am a long time customer, the verification link expired, please verify my identity.",account
+"Hello, my login details is locked, help me reset the password!",account
+"Also the app throws a server error, this is urgent, my invoice was charged twice!",billing
+"Hi team, my email address is not recognised, can you close my account",account
+"The courier shows no update, i contacted you before, also my account is not recognised, please send a replacement.",shipping
+"Please help, my order never arrived, where is my parcel!",shipping
+"It stopped working after the update, the mobile client will not load, also the shipment arrived damaged!",technical
+"Thanks, the sync service shows an error message...",technical
+"Please unlock my account, the verification link cannot be reset, also the renewal charge shows an unknown fee, this is urgent...",account
+"Please unlock my account, my account is not recognised",account
+"Please help, the login page will not load...",technical
+"The renewal charge shows an unknown fee, i want my money back...",billing
+"This is very frustrating, the package was left outside...",shipping
+"Thanks, the billing statement was charged twice, send me a corrected receipt!",billing
+"My email address does not work, also the mobile client is very slow",account
+"I am a long time customer, my dashboard throws a server error, also the shipment arrived damaged",technical
+"The verification link is not recognised, please verify my identity",account
+"Please help, the package is missing, also my username is locked.",shipping
+"Thanks, my dashboard throws a server error...",technical
+"I am a long time customer, my login details is not recognised!",account
+"Can you close my account, my password cannot be reset...",account
+"Hello, the courier never arrived, also my invoice has not arrived.",shipping
+"Please help, my order was left outside, can you trace the shipment",shipping
+"Please help, the sync service shows an error message, please fix this bug",technical
+The package never arrived...,shipping
+"Please help, the verification link is locked, please verify my identity, also my item is late.",account
+"My invoice needs to be corrected, can you fix the invoice...",billing
+"Here is the error log, the mobile client freezes after the update!",technical
+"Thanks, the website does not respond, can you investigate the crash...",technical
+"My invoice needs to be corrected, also my username does not work.",billing
+"This is urgent, my last bill is wrong!",billing
+"Hello, the billing statement failed to process, also my item is stuck in transit...",billing
+"My payment shows an unknown fee, send me a corrected receipt!",billing
+"I am a long time customer, my payment is wrong, also the courier is stuck in transit...",billing
+"Thanks, my payment is wrong, i want my money back...",billing
+"I need a new delivery date, my delivery is stuck in transit",shipping
+"I am a long time customer, my password is not recognised, please unlock my account!",account
+"The verification link is not recognised, please verify my identity!",account
+My profile is locked,account
+"This is urgent, my username is not recognised, help me reset the password.",account
+"This is urgent, the app does not respond.",technical
+"This is very frustrating, my password needs to be changed, i want to update my details!",account
+"The search function shows an error message, can you investigate the crash.",technical
+"Hi team, please unlock my account, the two factor code needs to be changed.",account
+"Please help, the upload feature is very slow, it stopped working after the update...",technical
+"Hello, the courier was left outside, can you trace the shipment...",shipping
+"I am a long time customer, my login details cannot be reset, please verify my identity.",account
+"Help me reset the password, hello, the two factor code needs to be changed.",account
+"The renewal charge failed to process, can you fix the invoice, also the upload feature shows an error message!",billing
+"My delivery was left outside, i need a new delivery date, also my email address needs to be changed!",account
+"Hi team, the renewal charge shows an unknown fee",billing
+"Hello, my order is stuck in transit, also the two factor code is locked, i need a new delivery date.",account
+"Hello, the website will not load, it stopped working after the update",technical
+"My last bill shows an unknown fee, also the upload feature has a bug on startup, thanks, i want my money back",billing
+"Please fix this bug, the login page does not respond, i contacted you before",technical
+My username cannot be reset,account
+"Hi team, the sync service is very slow, also the refund has not arrived...",technical
+"My delivery is stuck in transit, please send a replacement...",shipping
+"Hello, the two factor code needs to be changed, please verify my identity...",account
+"The login page will not load, here is the error log, also the tracking number is late",technical
+"The package is late, please send a replacement!",shipping
+"I am a long time customer, the website keeps crashing!",technical
+"The verification link is locked, help me reset the password, i contacted you before",account
+"Hello, the mobile client freezes after the update, please fix this bug, also the courier never arrived",technical
+"Please help, the billing statement was charged twice, i want my money back, also the verification link cannot be reset...",billing
+"Hello, also my profile was hacked, my item is missing!",shipping
+"My payment failed to process, please check my payment history...",billing
+"My item is missing, please change the delivery address!",shipping
+"My account was deleted by mistake, also my payment was taken after i cancelled!",account
+My account is not recognised!,account
+"This is urgent, the sync service has a bug on startup, here is the error log...",technical
+The refund failed to process.,billing
+"My delivery was sent to the wrong address, i need a new delivery date.",shipping
+"My username cannot be reset, help me reset the password!",account
+My account cannot be reset!,account
+"This is very frustrating, the login page will not load, it stopped working after the update",technical
+"My item is late, please change the delivery address...",shipping
+"The shipment is late, also my payment failed to process, i contacted you before, please send a replacement!",shipping
+"Please help, my last bill has not arrived, also my dashboard does not respond...",billing
+"The tracking number was sent to the wrong address, also the refund needs to be corrected!",shipping
+The website freezes after the update!,technical
+My login details is locked!,account
+The upload feature throws a server error,technical
+My invoice looks too high!,billing
+"The parcel shows no update, thanks!",shipping
+"My login details was deleted by mistake, also the refund needs to be corrected",account
+"This is urgent, my payment was charged twice, also the website is very slow!",billing
+"My last bill needs to be corrected, please check my payment history.",billing
+"This is urgent, my profile is not recognised, help me reset the password!",account
+"Thanks, my delivery arrived damaged.",shipping
+"My profile cannot be reset, this is urgent.",account
+"This is very frustrating, my invoice was charged twice...",billing
+"My account expired, please verify my identity.",account
+"Hi team, my password cannot be reset.",account
+"My payment looks too high, i want my money back, also the mobile client is very slow.",billing
+"The upload feature throws a server error, also the tracking number never arrived",technical
+"This is very frustrating, my account is locked, help me reset the password.",account
+"My subscription fee was charged twice, this is urgent.",billing
+"The shipment is missing, please change the delivery address, also the charge on my card shows an unknown fee!",shipping
+"Please unlock my account, my login details was hacked, hello.",account
+"My payment needs to be corrected, please check my payment history!",billing
+"The courier is missing, can you trace the shipment, also the website shows an error message...",shipping
+"The renewal charge failed to process, i want my money back!",billing
+"The renewal charge is wrong, send me a corrected receipt, please help, also the mobile client does not respond",billing
+"The refund needs to be corrected, please check my payment history!",billing
+"I contacted you before, the billing statement was charged twice, can you fix the invoice.",billing
+"Hi team, the renewal charge looks too high",billing
+"I am a long time customer, my order is missing, can you trace the shipment, also the verification link expired!",shipping
+"My username was deleted by mistake, also my invoice has not arrived...",account
+"The mobile client will not load, also my last bill has not arrived.",technical
+"Hi team, the sync service will not load, i need technical support!",technical
+"I need technical support, the search function keeps crashing...",technical
+"I am a long time customer, also the renewal charge was taken after i cancelled, here is the error log, the app keeps crashing!",technical
+"My dashboard is very slow, can you investigate the crash, also my account expired!",technical
+"The upload feature keeps crashing, also my payment looks too high.",technical
+"I contacted you before, my account expired, help me reset the password, also the website has a bug on startup.",account
+"My profile is locked, i want to update my details",account
+"My subscription fee shows an unknown fee, i want my money back.",billing
+The charge on my card was charged twice!,billing
+"Please help, the refund was taken after i cancelled, can you fix the invoice",billing
+"Also the parcel is stuck in transit, this is very frustrating, please refund the extra amount, the billing statement was taken after i cancelled",billing
+"This is very frustrating, my last bill has not arrived",billing
+"Please help, my invoice shows an unknown fee, i want my money back.",billing
+The website keeps crashing!,shipping
+"My subscription fee failed to process, send me a corrected receipt, also the package never arrived...",billing
+"The shipment is missing, please send a replacement, also my login details is not recognised!",shipping
+"Hello, my login details was deleted by mistake!",account
+The refund failed to process...,billing
+"I contacted you before, the sync service has a bug on startup, please fix this bug...",technical
+"The sync service will not load, can you investigate the crash, also my password is not recognised...",technical
+"My delivery is missing, can you trace the shipment, also the sync service freezes after the update",shipping
+"My profile is locked, i want to update my details",account
+"The sync service throws a server error, it stopped working after the update.",shipping
+"This is very frustrating, the renewal charge was charged twice.",billing
+"Hi team, my password does not work, help me reset the password, also my order is stuck in transit",account
+"Can you close my account, hi team, the two factor code does not work...",account
+"I am a long time customer, my login details cannot be reset.",account
+"Thanks, the courier is late, also the verification link was hacked!",shipping
+"My dashboard shows an error message, here is the error log...",technical
+"Please help, the sync service throws a server error, please fix this bug...",technical
+"This is very frustrating, the mobile client has a bug on startup, can you investigate the crash",technical
+"The parcel never arrived, also the mobile client has a bug on startup, thanks.",shipping
+"This is urgent, my account needs to be changed, also the upload feature will not load",account
+"The login page does not respond, can you investigate the crash",technical
+"The charge on my card failed to process, can you fix the invoice, also the tracking number was left outside",billing
+"Hi team, my email address cannot be reset",shipping
+"Can you investigate the crash, also my username cannot be reset, my dashboard shows an error message.",technical
+"The shipment is missing, please change the delivery address, also my invoice was charged twice.",shipping
+"The app freezes after the update, please fix this bug!",technical
+"The courier arrived damaged, please change the delivery address...",shipping
+The search function throws a server error...,technical
+"This is very frustrating, the courier was left outside, please send a replacement",shipping
+"This is urgent, the renewal charge is wrong, please refund the extra amount, also the tracking number arrived damaged!",billing
+"I contacted you before, the app freezes after the update, can you investigate the crash, also the renewal charge failed to process",technical
+"Please send a replacement, my delivery is late!",shipping
+"The package arrived damaged, can you trace the shipment, also my invoice was charged twice...",shipping
+"The website keeps crashing, please fix this bug, also my invoice needs to be corrected...",technical
+"Where is my parcel, the package never arrived...",shipping
+My email address was deleted by mistake...,account
+"The login page is very slow, it stopped working after the update!",technical
+"My password was hacked, please verify my identity.",account
+"The verification link expired, i want to update my details.",account
+"This is urgent, my login details is locked, can you close my account!",account
+"Hello, the parcel was left outside, where is my parcel, also my email address is not recognised.",shipping
+"My account needs to be changed, i want to update my details",account
+"Thanks, my payment needs to be corrected!",billing
+"My profile was deleted by mistake, i contacted you before, please verify my identity, also the refund shows an unknown fee.",account
+"Also the package is missing, the upload feature does not respond, i am a long time customer...",technical
+"This is urgent, the two factor code cannot be reset!",account
+My order is missing...,shipping
+"This is urgent, my order never arrived, please send a replacement",shipping
+"Thanks, my invoice was charged twice, also the mobile client shows an error message!",account
+"It stopped working after the update, the app has a bug on startup",technical
+"The shipment arrived damaged, where is my parcel",shipping
+My last bill has not arrived,account
+"My last bill is wrong, please refund the extra amount...",billing
+The website keeps crashing!,technical
+"My login details cannot be reset, i want to update my details, also the mobile client freezes after the update...",account
+"My profile cannot be reset, can you close my account.",account
+"Hello, the billing statement was taken after i cancelled, can you fix the invoice...",billing
+"The upload feature will not load, here is the error log, also the charge on my card has not arrived.",technical
+"I contacted you before, the mobile client shows an error message, here is the error log, also my username was hacked",technical
+"I contacted you before, my dashboard does not respond, i need technical support, also my profile cannot be reset...",technical
+"My delivery arrived damaged, please change the delivery address...",shipping
+"Thanks, my last bill was charged twice, please refund the extra amount",billing
+"Thanks, can you trace the shipment, the parcel is late",shipping
+"The sync service has a bug on startup, i need technical support, also the courier never arrived.",technical
+"Please verify my identity, my email address is locked, also my order is missing!",account
+"My profile is not recognised, can you close my account...",account
+"I contacted you before, my email address expired, please verify my identity, also the upload feature throws a server error.",account
+"The app has a bug on startup, it stopped working after the update!",technical
+"The two factor code expired, also the parcel is missing...",account
+"This is very frustrating, my order is stuck in transit.",shipping
+My item was left outside...,shipping
+"Thanks, my account is locked, please verify my identity!",account
+"Here is the error log, the mobile client throws a server error, also the verification link needs to be changed.",technical
+"My payment has not arrived, i contacted you before, please refund the extra amount, also my email address expired.",billing
+"The tracking number was sent to the wrong address, please send a replacement.",shipping
+"My invoice is wrong, also the login page shows an error message!",billing
+"My password does not work, please verify my identity, this is very frustrating",account
+"My username is locked, also the website does not respond.",account
+"Hello, my order was sent to the wrong address.",shipping
+"Please help, help me reset the password, my password is locked",account
+"Please help, my profile needs to be changed.",account
+"My subscription fee needs to be corrected, please check my payment history, also the two factor code was deleted by mistake...",billing
+"Hello, the parcel was sent to the wrong address.",shipping
+"My order was sent to the wrong address, i need a new delivery date.",shipping
+My dashboard keeps crashing.,technical
+"Hello, the two factor code expired, can you close my account",account
+"The shipment was left outside, can you trace the shipment, also my account is locked...",shipping
+"Also my subscription fee looks too high, the shipment is late, this is urgent.",shipping
+My email address expired...,account
+"I am a long time customer, the package arrived damaged, can you trace the shipment!",shipping
+"My payment has not arrived, please check my payment history",billing
+"My profile cannot be reset, please unlock my account...",account
+"Please send a replacement, this is urgent, my delivery arrived damaged.",account
+"My payment was taken after i cancelled, please refund the extra amount.",billing
