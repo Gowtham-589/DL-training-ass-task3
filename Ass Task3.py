@@ -1,4 +1,4 @@
-   
+
 import re
 import random
 import importlib
@@ -230,7 +230,7 @@ def main():
     X_tr, X_te, y_tr, y_te = train_test_split(
         df, df.label, test_size=0.25, stratify=df.label, random_state=SEED)
 
-    # TF-IDF + LogReg 
+    # TF-IDF + LogReg
     pipe = Pipeline([
         ("tfidf", TfidfVectorizer(ngram_range=(1, 2), min_df=2, stop_words="english")),
         ("clf", LogisticRegression(max_iter=1000, C=3.0)),
@@ -272,7 +272,7 @@ def main():
     print("\nking - man + woman -> " + res[0][0])
     print("   top-3:", ", ".join(f"{x} ({sc:.2f})" for x, sc in res))
 
-    # Averaged sentence vectors 
+    # Averaged sentence vectors
     Xtr_v = np.vstack([sentence_vector(t, emb) for t in X_tr.tokens])
     Xte_v = np.vstack([sentence_vector(t, emb) for t in X_te.tokens])
     clf = LogisticRegression(max_iter=2000, C=10.0).fit(Xtr_v, y_tr)
